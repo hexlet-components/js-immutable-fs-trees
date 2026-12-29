@@ -1,0 +1,19 @@
+// Окружение для GitHub Codespaces и Dev Containers, основа из `mise generate devcontainer`.
+// Версии node и pnpm берутся из mise.toml.
+{
+  "name": "js-immutable-fs-trees",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers-extra/features/mise:1": {}
+  },
+  "containerEnv": {
+    "MISE_TRUSTED_CONFIG_PATHS": "${containerWorkspaceFolder}"
+  },
+  "remoteEnv": {
+    "PATH": "/home/vscode/.local/share/mise/shims:${containerEnv:PATH}"
+  },
+  // Для запуска и тестов хватает node и pnpm. Остальные инструменты из mise.toml
+  // нужны проверкам репозитория, их ставит `mise install`.
+  "postCreateCommand": "mise install node pnpm && make install",
+  "waitFor": "postCreateCommand"
+}

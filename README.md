@@ -22,6 +22,12 @@
 
 Нужна курсам, где сравнивают этот подход с изменяемыми деревьями из [@hexlet/trees](https://github.com/hexlet-components/js-trees). На таком сравнении видно, что неизменяемость даёт (безопасное разделение данных) и чего стоит (пересборка пути до корня на каждое изменение).
 
+## Запуск в браузере
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/hexlet-components/js-immutable-fs-trees?quickstart=1)
+
+Кнопка открывает проект в редакторе GitHub Codespaces. Node.js, pnpm и зависимости ставятся сами при создании, это занимает несколько минут. Когда установка закончится, выполните в терминале `make test`.
+
 ## Install
 
 ```sh
